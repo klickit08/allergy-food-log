@@ -2285,11 +2285,12 @@ function buildWeekMarks(week) {
     const dayOfWeek = getDayOfWeek(day.date);
 
     (day.batches || []).forEach(batch => {
-      // Handle groups: mark each member food
+      // Handle groups: mark each member food (only if confirmed)
       const groups = batch.groups || [];
       const groupedIds = new Set();
       groups.forEach(g => {
         g.food_ids.forEach(id => groupedIds.add(id));
+        if (g.status !== "confirmed" && !g.note) return; // skip pending groups
         g.food_ids.forEach(foodId => {
           const info = foodLookup[foodId];
           if (!info) return;
@@ -2302,24 +2303,26 @@ function buildWeekMarks(week) {
         });
       });
 
-      // Individual foods (not in a group)
+      // Individual foods (not in a group) — only send confirmed, moved, or noted items
       batch.foods.forEach(f => {
         if (groupedIds.has(f.food_id)) return;
+        if (f.removed) return; // skip removed items entirely
         const info = foodLookup[f.food_id];
         if (!info) return;
 
         let value = "";
         let note = f.note || null;
 
-        if (f.removed) {
-          value = "";
-        } else if (f.moved_to) {
+        if (f.moved_to) {
           value = "→";
         } else if (f.status === "confirmed") {
           value = "✓";
           if (f.dose_pct != null && f.dose_pct < 100) {
             value = "✓ " + f.dose_pct + "%";
           }
+        } else {
+          // Pending with no note — skip, don't overwrite sheet data
+          if (!note) return;
         }
 
         marks.push({ mondayDate, foodName: info.name, dayOfWeek, value, note });
