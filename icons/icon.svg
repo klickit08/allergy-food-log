@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#3b6b8a"/>
+  <text x="256" y="200" text-anchor="middle" font-size="140" fill="white" font-family="Arial, sans-serif">AFL</text>
+  <circle cx="256" cy="340" r="80" fill="none" stroke="#7ec4e0" stroke-width="12"/>
+  <path d="M226 340 L248 362 L290 318" fill="none" stroke="#4a9e3f" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

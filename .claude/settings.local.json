@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node scripts/server.js)",
+      "Bash(node -e ':*)",
+      "Bash(node -c app.js)",
+      "Bash(node -e \"const s = require\\('./data/schedule.json'\\); let count = 0; s.days.forEach\\(d => d.batches.forEach\\(b => b.foods.forEach\\(f => { if \\(f.food_id === 'food_23' || \\(f.food_id && f.food_id.startsWith\\('custom_'\\)\\)\\) count++; }\\)\\)\\); console.log\\('Hazelnut/custom entries in schedule:', count\\);\")"
+    ]
+  }
+}

@@ -1,0 +1,1220 @@
+{
+  "week_start": "2026-04-06",
+  "week_number": 1,
+  "archive": [],
+  "persistent_groups": [],
+  "days": [
+    {
+      "date": "2026-04-06",
+      "day": "Monday",
+      "batches": [
+        {
+          "batch_id": "mon_morning",
+          "time_of_day": "morning",
+          "foods": [
+            {
+              "food_id": "med_01",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "med_02",
+              "status": "confirmed",
+              "confirmed_at": "2026-04-21T18:40:49.591Z",
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_05",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_01",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_02",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_03",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_04",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_23",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_06",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_07",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_08",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            }
+          ],
+          "groups": []
+        },
+        {
+          "batch_id": "mon_afternoon",
+          "time_of_day": "afternoon",
+          "foods": [
+            {
+              "food_id": "food_21",
+              "status": "confirmed",
+              "confirmed_at": "2026-04-21T18:40:55.471Z",
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            }
+          ],
+          "groups": []
+        },
+        {
+          "batch_id": "mon_evening",
+          "time_of_day": "evening",
+          "foods": [],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "date": "2026-04-07",
+      "day": "Tuesday",
+      "batches": [
+        {
+          "batch_id": "tue_morning",
+          "time_of_day": "morning",
+          "foods": [
+            {
+              "food_id": "med_01",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "med_02",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_05",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_01",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_02",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_03",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_04",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_06",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_07",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_08",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_23",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            }
+          ],
+          "groups": []
+        },
+        {
+          "batch_id": "tue_afternoon",
+          "time_of_day": "afternoon",
+          "foods": [
+            {
+              "food_id": "food_21",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            }
+          ],
+          "groups": []
+        },
+        {
+          "batch_id": "tue_evening",
+          "time_of_day": "evening",
+          "foods": [],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "date": "2026-04-08",
+      "day": "Wednesday",
+      "batches": [
+        {
+          "batch_id": "wed_morning",
+          "time_of_day": "morning",
+          "foods": [
+            {
+              "food_id": "med_01",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "med_02",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_05",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_01",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_02",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_03",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_04",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_06",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_07",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_08",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_23",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            }
+          ],
+          "groups": []
+        },
+        {
+          "batch_id": "wed_afternoon",
+          "time_of_day": "afternoon",
+          "foods": [
+            {
+              "food_id": "food_21",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_11",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_12",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            }
+          ],
+          "groups": []
+        },
+        {
+          "batch_id": "wed_evening",
+          "time_of_day": "evening",
+          "foods": [],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "date": "2026-04-09",
+      "day": "Thursday",
+      "batches": [
+        {
+          "batch_id": "thu_morning",
+          "time_of_day": "morning",
+          "foods": [
+            {
+              "food_id": "med_01",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "med_02",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_05",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_01",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_02",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_03",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_04",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_06",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_07",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_08",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_23",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            }
+          ],
+          "groups": []
+        },
+        {
+          "batch_id": "thu_afternoon",
+          "time_of_day": "afternoon",
+          "foods": [
+            {
+              "food_id": "food_21",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_09",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_10",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_11",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            }
+          ],
+          "groups": []
+        },
+        {
+          "batch_id": "thu_evening",
+          "time_of_day": "evening",
+          "foods": [],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "date": "2026-04-10",
+      "day": "Friday",
+      "batches": [
+        {
+          "batch_id": "fri_morning",
+          "time_of_day": "morning",
+          "foods": [
+            {
+              "food_id": "med_01",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "med_02",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_05",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_01",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_02",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_03",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_04",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_06",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_07",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_08",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_23",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            }
+          ],
+          "groups": []
+        },
+        {
+          "batch_id": "fri_afternoon",
+          "time_of_day": "afternoon",
+          "foods": [
+            {
+              "food_id": "food_21",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_09",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_10",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_12",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            }
+          ],
+          "groups": []
+        },
+        {
+          "batch_id": "fri_evening",
+          "time_of_day": "evening",
+          "foods": [],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "date": "2026-04-11",
+      "day": "Saturday",
+      "batches": [
+        {
+          "batch_id": "sat_morning",
+          "time_of_day": "morning",
+          "foods": [
+            {
+              "food_id": "med_01",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "med_02",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_05",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_01",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_02",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_03",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_04",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_06",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_07",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_08",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_23",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            }
+          ],
+          "groups": []
+        },
+        {
+          "batch_id": "sat_afternoon",
+          "time_of_day": "afternoon",
+          "foods": [
+            {
+              "food_id": "food_21",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_11",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_12",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_14",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            }
+          ],
+          "groups": []
+        },
+        {
+          "batch_id": "sat_evening",
+          "time_of_day": "evening",
+          "foods": [],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "date": "2026-04-12",
+      "day": "Sunday",
+      "batches": [
+        {
+          "batch_id": "sun_morning",
+          "time_of_day": "morning",
+          "foods": [
+            {
+              "food_id": "med_01",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "med_02",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_05",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_01",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_02",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_03",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_04",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_06",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_07",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_08",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_23",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            }
+          ],
+          "groups": []
+        },
+        {
+          "batch_id": "sun_afternoon",
+          "time_of_day": "afternoon",
+          "foods": [
+            {
+              "food_id": "food_21",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_09",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_10",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_13",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_15",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_16",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_18",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_20",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            },
+            {
+              "food_id": "food_22",
+              "status": "pending",
+              "confirmed_at": null,
+              "rescheduled_from": null,
+              "dose_pct": 100,
+              "note": null,
+              "moved_to": null,
+              "removed": false
+            }
+          ],
+          "groups": []
+        },
+        {
+          "batch_id": "sun_evening",
+          "time_of_day": "evening",
+          "foods": [],
+          "groups": []
+        }
+      ]
+    }
+  ]
+}

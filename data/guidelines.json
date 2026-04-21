@@ -1,0 +1,327 @@
+{
+  "period": "April–June 2026",
+  "last_updated": "2026-04-06",
+  "session": {
+    "start_date": "2026-04-06",
+    "end_date": "2026-06-17",
+    "visit_dates": [
+      "2026-06-16",
+      "2026-06-17"
+    ],
+    "session_number": 11,
+    "total_sessions": 24
+  },
+  "categories": [
+    {
+      "category": "Medications",
+      "frequency": "daily",
+      "items": [
+        {
+          "id": "med_01",
+          "name": "Flonase",
+          "dose": "1 spray",
+          "dose_amount": 1,
+          "dose_unit": "spray",
+          "frequency": "daily"
+        },
+        {
+          "id": "med_02",
+          "name": "SLIT",
+          "dose": "2 sprays",
+          "dose_amount": 2,
+          "dose_unit": "sprays",
+          "frequency": "daily"
+        }
+      ]
+    },
+    {
+      "category": "Daily Foods",
+      "frequency": "daily",
+      "items": [
+        {
+          "id": "food_01",
+          "name": "Brazil Nut",
+          "dose": "1/8 tsp",
+          "dose_amount": 0.125,
+          "dose_unit": "tsp",
+          "frequency": "daily",
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "id": "food_02",
+          "name": "Sesame",
+          "dose": "1/4 tsp",
+          "dose_amount": 0.25,
+          "dose_unit": "tsp",
+          "frequency": "daily",
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "id": "food_03",
+          "name": "Buckwheat",
+          "dose": "1 tsp",
+          "dose_amount": 1,
+          "dose_unit": "tsp",
+          "frequency": "daily"
+        },
+        {
+          "id": "food_04",
+          "name": "Pine Nut",
+          "dose": "10 nuts",
+          "dose_amount": 10,
+          "dose_unit": "nuts",
+          "frequency": "daily",
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "id": "food_05",
+          "name": "Soy",
+          "dose": "65ml",
+          "dose_amount": 65,
+          "dose_unit": "ml",
+          "frequency": "daily"
+        },
+        {
+          "id": "food_06",
+          "name": "Macadamia",
+          "dose": "1 serving",
+          "dose_amount": 1,
+          "dose_unit": "serving",
+          "frequency": "daily"
+        },
+        {
+          "id": "food_07",
+          "name": "Peanut",
+          "dose": "3 peanuts",
+          "dose_amount": 3,
+          "dose_unit": "peanuts",
+          "frequency": "daily",
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "id": "food_08",
+          "name": "Rye Flour",
+          "dose": "1 gummy",
+          "dose_amount": 1,
+          "dose_unit": "gummy",
+          "frequency": "daily",
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "id": "food_23",
+          "name": "Hazelnut",
+          "dose": "1 serving",
+          "dose_amount": 1,
+          "dose_unit": "serving",
+          "frequency": "daily",
+          "days": [0,1,2,3,4,5,6]
+        }
+      ]
+    },
+    {
+      "category": "3x Per Week",
+      "frequency": "3x_week",
+      "items": [
+        {
+          "id": "food_09",
+          "name": "Sunflower Seed",
+          "dose": "1/2 serving",
+          "dose_amount": 0.5,
+          "dose_unit": "serving",
+          "frequency": "3x_week",
+          "days": [
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "id": "food_10",
+          "name": "Pumpkin Seed",
+          "dose": "1/4 serving",
+          "dose_amount": 0.25,
+          "dose_unit": "serving",
+          "frequency": "3x_week",
+          "days": [
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "id": "food_11",
+          "name": "GF Oat Flour",
+          "dose": "1 tsp",
+          "dose_amount": 1,
+          "dose_unit": "tsp",
+          "frequency": "3x_week",
+          "days": [
+            0,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "category": "3–5x Per Week",
+      "frequency": "3_5x_week",
+      "items": [
+        {
+          "id": "food_12",
+          "name": "Ripple Milk",
+          "dose": "2 tsp",
+          "dose_amount": 2,
+          "dose_unit": "tsp",
+          "frequency": "3x_week",
+          "days": [
+            2,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "category": "1x Per Week",
+      "frequency": "1x_week",
+      "items": [
+        {
+          "id": "food_13",
+          "name": "Coconut",
+          "dose": "90 ml",
+          "dose_amount": 90,
+          "dose_unit": "ml",
+          "frequency": "1x_week",
+          "days": [
+            6
+          ]
+        },
+        {
+          "id": "food_14",
+          "name": "Chickpeas",
+          "dose": "12 chickpeas",
+          "dose_amount": 12,
+          "dose_unit": "chickpeas",
+          "frequency": "1x_week",
+          "days": [
+            5
+          ]
+        },
+        {
+          "id": "food_15",
+          "name": "Poppy Seed",
+          "dose": "1/4 tsp",
+          "dose_amount": 0.25,
+          "dose_unit": "tsp",
+          "frequency": "1x_week",
+          "days": [
+            6
+          ]
+        },
+        {
+          "id": "food_16",
+          "name": "Chia Seed",
+          "dose": "1/4 tsp",
+          "dose_amount": 0.25,
+          "dose_unit": "tsp",
+          "frequency": "1x_week",
+          "days": [
+            6
+          ]
+        },
+        {
+          "id": "food_18",
+          "name": "Flax Seed",
+          "dose": "1/4 serving",
+          "dose_amount": 0.25,
+          "dose_unit": "serving",
+          "frequency": "1x_week",
+          "days": [
+            6
+          ]
+        },
+        {
+          "id": "food_20",
+          "name": "Mustard",
+          "dose": "1/2 tsp",
+          "dose_amount": 0.5,
+          "dose_unit": "tsp",
+          "frequency": "1x_week",
+          "days": [
+            6
+          ]
+        },
+        {
+          "id": "food_21",
+          "name": "Apple, Pear, Stone Fruit",
+          "dose": "1 serving",
+          "dose_amount": 1,
+          "dose_unit": "serving",
+          "frequency": "daily",
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "id": "food_22",
+          "name": "White Fish",
+          "dose": "1 serving",
+          "dose_amount": 1,
+          "dose_unit": "serving",
+          "frequency": "1x_week",
+          "days": [
+            6
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": "Millet and Lentil removed from current protocol (crossed out on sheet)"
+}

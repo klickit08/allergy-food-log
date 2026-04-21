@@ -1,0 +1,17 @@
+{
+  "name": "Allergy Food Log",
+  "short_name": "Food Log",
+  "description": "Track daily food allergy oral immunotherapy doses",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f4ef",
+  "theme_color": "#3b6b8a",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

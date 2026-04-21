@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#3b6b8a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Food Log">
+  <title>Allergy Food Log</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <h1>Allergy Food Log</h1>
+      <div class="header-btns">
+        <button id="export-btn" class="header-btn" title="Append to Google Sheets">&#128196; Append</button>
+        <button id="open-editor-btn" class="header-btn" title="Edit Guidelines">&#9881;</button>
+      </div>
+    </div>
+    <p id="period-label" class="period-label"></p>
+    <!-- 10-week session progress bar -->
+    <div id="session-progress" class="session-progress"></div>
+  </header>
+
+  <!-- Week navigator: big week label + prev/next arrows + new week -->
+  <div id="week-nav" class="week-nav">
+    <button id="prev-week-btn" class="week-arrow-btn" title="Previous week">&#9664;</button>
+    <div class="week-nav-center">
+      <div id="week-label" class="week-label"></div>
+      <div id="week-dates" class="week-dates"></div>
+    </div>
+    <button id="next-week-btn" class="week-arrow-btn" title="Next week">&#9654;</button>
+  </div>
+  <!-- session-controls removed from main UI, now in gear menu -->
+
+  <!-- Dose warnings area -->
+  <div id="warnings" class="warnings-area"></div>
+
+  <!-- Day navigation tabs -->
+  <nav id="day-tabs" class="day-tabs"></nav>
+
+  <!-- Main content area: shows one day at a time -->
+  <main id="day-view" class="day-view"></main>
+
+  <!-- Progress summary bar -->
+  <footer id="progress-bar" class="progress-bar"></footer>
+
+  <!-- Guidelines editor overlay (hidden by default) -->
+  <div id="guidelines-editor" class="guidelines-editor hidden">
+    <div class="editor-header">
+      <h2>Guidelines Editor</h2>
+      <button id="close-editor" class="editor-close">&times;</button>
+    </div>
+    <div id="editor-content" class="editor-content"></div>
+  </div>
+
+  <!-- Tesseract.js for OCR (loaded from CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js" async></script>
+  <script src="app.js"></script>
+  <script>
+    // Register service worker for PWA
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/sw.js").catch(() => {});
+    }
+  </script>
+</body>
+</html>
